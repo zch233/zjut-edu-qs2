@@ -1,0 +1,52 @@
+.question-logic-dialog {
+    z-index: 3000;
+    .el-select-dropdown.el-popper {
+        z-index: 3001;
+    }
+    .el-dialog__body {
+        padding-top: 0;
+    }
+    .el-divider--horizontal {
+        margin: 0;
+        margin-bottom: 16px;
+    }
+}
+
+.el-popover{
+    left:-170px;                
+}
+
+.question-logic-item {
+    background: #f5f7fa;
+    border-radius: 4px 4px 4px 4px;
+    opacity: 1;
+    border: 1px solid #efefef;
+    padding: 16px;
+    margin-top: 8px;
+    .mae {
+        // display: flex;
+        span.left {
+            width: 36px;
+            display: inline-block;
+            text-align: right;
+        }
+        .el-select {
+            margin: 0 8px;
+        }
+        .el-icon-circle-plus-outline,.el-icon-remove-outline {
+            font-size: 18px;
+            color: #0486fe;
+            cursor: pointer;
+        }
+    }
+    .ato {
+        span.left {
+            width: 36px;
+            display: inline-block;
+            text-align: right;
+        }
+        .el-select {
+            margin: 8px 8px;
+        }
+    }
+}
